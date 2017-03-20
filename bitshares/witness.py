@@ -42,3 +42,7 @@ class Witness(dict):
         if not self.cached:
             self.refresh()
         return super(Witness, self).items()
+
+    @property
+    def account(self):
+        return Account(self.witness)
